@@ -1,0 +1,12 @@
+# results and test footage never go up
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.wav
+*-cut.xml
+*-cuts.md
+models/
+__pycache__/
+.DS_Store
+CLAUDE.md

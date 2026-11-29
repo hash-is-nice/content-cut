@@ -75,6 +75,10 @@ Finer settings (the quiet line, the shortest piece worth keeping, the filler lis
 - Retakes of a whole sentence aren't detected. That's a creative choice, so it's left to you.
 - The XML is Final Cut Pro 7 XML (xmeml), which Premiere imports. Tested for valid XML and frame counts, not yet in every editor.
 
+## More tools
+
+- [clip-cutaway](https://github.com/hash-is-nice/clip-cutaway): run it on the cut video to find where B-roll would help, and what to show.
+
 ## Licence
 
 MIT

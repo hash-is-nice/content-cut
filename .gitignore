@@ -10,3 +10,19 @@ models/
 __pycache__/
 .DS_Store
 CLAUDE.md
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+# Credentials
+credentials*.json
+service-account*.json
+*-credentials.json
+# Environments
+venv/
+.venv/
+node_modules/
